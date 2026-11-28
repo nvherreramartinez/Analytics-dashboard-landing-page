@@ -31,7 +31,7 @@ Las preguntas concretas que guiaron el proyecto:
 | Capa | Tecnología | Rol |
 |------|------------|-----|
 | Hosting | Firebase Hosting | Sirve el sitio estático y aplica cabeceras `no-cache` en `js`, `css` y `html` |
-| Medición | Google Analytics 4 | Captura vistas, eventos, fuentes de tráfico y audiencia[cite: 2, 3] |
+| Medición | Google Analytics 4 | Captura vistas, eventos, fuentes de tráfico y audiencia[cite:(dashboard-inicio.jpeg), 3] |
 | Reportes | GA4 + Correo programado | Envío automático de informes por email al cliente |
 | Código | HTML / CSS / JavaScript | Frontend del sitio y scripts modulares |
 
